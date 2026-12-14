@@ -1,0 +1,11 @@
+{
+  "name": "guardrails-servicenow-pdi",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@servicenow/sdk": "4.15.0"
+  },
+  "engines": {
+    "node": ">=20.18.0"
+  }
+}
